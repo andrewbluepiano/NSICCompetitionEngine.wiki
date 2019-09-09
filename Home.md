@@ -9,17 +9,17 @@ A webserver (Apache) that supports PHP and SQL.
 ## Files to configure
 - A config.ini file that you will need to fill out with appropriate SQL account information. This is the format(vars) that the posted code looks for. 
 
-[nsic read only]
-rdserver = localhost
-rdusername = 
-rdpassword = 
-rddbname = DBNAME
+[read only] <br>
+rdserver = localhost<br>
+rdusername = <br>
+rdpassword = <br>
+rddbname = DBNAME<br>
 
-[writing]
-wrserver = localhost
-wrusername = 
-wrpassword = 
-wrdbname = DBNAME
+[writing]<br>
+wrserver = localhost<br>
+wrusername = <br>
+wrpassword = <br>
+wrdbname = DBNAME<br>
 
 - Run a search for "PATH" over all files. You will need to update those. 
 
