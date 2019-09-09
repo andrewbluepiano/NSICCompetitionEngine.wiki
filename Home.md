@@ -3,7 +3,8 @@
 The engine is still a work in progress, but what is posted functions once you add a few things on your end.
 
 ## Things you will need installed:
-A webserver (Apache) that supports PHP and SQL. 
+A webserver (Apache) that supports PHP and SQL. <br>
+A SQL DB matching the structure posted. 
 
 
 ## Files to configure
